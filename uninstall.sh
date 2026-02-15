@@ -7,7 +7,7 @@ YELLOW='\033[1;33m'
 BOLD='\033[1m'
 NC='\033[0m'
 
-echo -e "${BOLD}Browser Terminal — Uninstall${NC}"
+echo -e "${BOLD}Shello — Uninstall${NC}"
 echo ""
 echo "This will remove:"
 echo "  - ~/bin/ttyd and ~/bin/cloudflared"

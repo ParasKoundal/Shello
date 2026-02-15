@@ -2,7 +2,7 @@
 set -e
 
 # ============================================================
-# Browser Terminal Setup Script
+# Shello Setup Script
 # Exposes a terminal on any Linux server via a permanent URL
 # using ttyd + Cloudflare Tunnel (no open ports, no VPN needed)
 # ============================================================

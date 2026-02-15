@@ -1,8 +1,14 @@
-# Browser Terminal — Access Any Server From Any Browser
+# Shello — Access Any Server From Any Browser
 
 Turn any Linux server into a browser-accessible terminal with a permanent URL. No VPN, no port forwarding, no sudo required.
 
-**Use cases:** university servers behind VPNs, home labs, cloud VMs, office machines — anything you can SSH into once.
+## Why
+
+Accessing servers behind a VPN is painful. You need the right VPN client, the right config, sometimes a specific OS, and it often breaks on mobile. Even when it works, it's VPN connect → SSH client → type credentials → hope the connection holds. Every time.
+
+This replaces all of that with a single URL. Open a browser, type your address, you're in — from your laptop, your phone, a library computer, whatever. One-time setup, then it just works.
+
+**Works with:** university servers, corporate machines behind VPNs, home labs, cloud VMs, office workstations — any Linux server you can SSH into once.
 
 ## How It Works
 
@@ -76,7 +82,7 @@ Phone keyboards lack function keys, which matters for `tmux`/`byobu`. Options:
   alias bp='byobu select-window -t :-'  # prev tab
   alias bw='byobu new-window'           # new tab
   ```
-- **Android:** install [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) for F-keys and modifiers
+- **Android:** install AnySoftKeyboard
 
 ## Security
 

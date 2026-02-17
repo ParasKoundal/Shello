@@ -1,7 +1,8 @@
 # Shello — Access Any Server From Any Browser
 
 Turn any Linux server into a browser-accessible terminal with a permanent URL. No VPN, no port forwarding, no sudo required.
-
+ > Shello can also be integrated with [ShelloHub](https://github.com/ParasKoundal/ShelloHub) . It is a web dashboard to monitor and connect to all your Shello-configured servers from one place.
+> 
 ## Why
 
 Accessing servers behind a VPN is painful. You need the right VPN client, the right config, sometimes a specific OS, and it often breaks on mobile. Even when it works, it's VPN connect → SSH client → type credentials → hope the connection holds. Every time.

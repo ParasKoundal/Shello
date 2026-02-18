@@ -10,6 +10,7 @@ Accessing servers behind a VPN is painful. You need the right VPN client, the ri
 This replaces all of that with a single URL. Open a browser, type your address, you're in — from your laptop, your phone, a library computer, whatever. One-time setup, then it just works.
 
 **Works with:** university servers, corporate machines behind VPNs, home labs, cloud VMs, office workstations — any Linux server you can SSH into once.
+> Not all organizations might be comfortable with this setup.
 
 ## How It Works
 
